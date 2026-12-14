@@ -3,21 +3,22 @@
   "repository": "world-law-us-03",
   "publicBase": "https://nanalab.kr/world-law-us-03/",
   "counts": {
-    "distinctCodeSections": 4611,
-    "sourceSnapshotRecords": 4611,
-    "sourceTitlePackages": 2,
-    "localNormativeBodyDocuments": 4606,
-    "sourceExcerptDocuments": 5,
-    "tableExcerptDocuments": 5,
+    "distinctCodeSections": 5863,
+    "sourceSnapshotRecords": 5863,
+    "sourceTitlePackages": 3,
+    "localNormativeBodyDocuments": 5857,
+    "sourceExcerptDocuments": 6,
+    "tableExcerptDocuments": 6,
     "figureExcerptDocuments": 0,
-    "localLawDocuments": 4611,
-    "localHtmlPages": 4625,
-    "sitemapUrls": 4625,
-    "immutableReleaseSitemapURLs": 4619,
-    "noteContainedSectionsNotCounted": 305,
-    "emptyStatusOnlySourceBlocksNotCounted": 648
+    "localLawDocuments": 5863,
+    "localHtmlPages": 5882,
+    "sitemapUrls": 5882,
+    "immutableReleaseSitemapURLs": 5875,
+    "noteContainedSectionsNotCounted": 337,
+    "emptyStatusOnlySourceBlocksNotCounted": 726,
+    "ruleReferencePlaceholdersNotCounted": 69
   },
-  "asOf": "2026-12-14T15:37:01.697761+00:00",
+  "asOf": "2026-12-14T16:46:44.097446+00:00",
   "languages": [
     "ko",
     "en",
@@ -56,6 +57,18 @@
       },
       "sourceSnapshots": 150,
       "sitemapURLs": 154
+    },
+    {
+      "base": "https://nanalab.kr/world-law-us-03/source-releases/us-title18-pl119-154-20261215/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-03/source-releases/us-title18-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title18-pl119-154-20261215/index.html",
+        "en": "source-releases/us-title18-pl119-154-20261215/en/index.html",
+        "zh": "source-releases/us-title18-pl119-154-20261215/zh/index.html",
+        "es": "source-releases/us-title18-pl119-154-20261215/es/index.html"
+      },
+      "sourceSnapshots": 1252,
+      "sitemapURLs": 1256
     }
   ],
   "textOnly": true,

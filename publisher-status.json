@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "repository": "world-law-us-03",
+  "publicBase": "https://nanalab.kr/world-law-us-03/",
+  "counts": {
+    "distinctCodeSections": 4461,
+    "sourceSnapshotRecords": 4461,
+    "sourceTitlePackages": 1,
+    "localNormativeBodyDocuments": 4456,
+    "sourceExcerptDocuments": 5,
+    "tableExcerptDocuments": 5,
+    "figureExcerptDocuments": 0,
+    "localLawDocuments": 4461,
+    "localHtmlPages": 4470,
+    "sitemapUrls": 4470,
+    "immutableReleaseSitemapURLs": 4465,
+    "noteContainedSectionsNotCounted": 303,
+    "emptyStatusOnlySourceBlocksNotCounted": 645
+  },
+  "asOf": "2026-12-14T14:31:00.355258+00:00",
+  "languages": [
+    "ko",
+    "en",
+    "zh",
+    "es"
+  ],
+  "languagePaths": {
+    "ko": "",
+    "en": "en/",
+    "zh": "zh/",
+    "es": "es/"
+  },
+  "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+  "officialRelease": "Online@119-154",
+  "immutableReleaseDirectories": [
+    {
+      "base": "https://nanalab.kr/world-law-us-03/source-releases/us-title16-pl119-154-20261214/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-03/source-releases/us-title16-pl119-154-20261214/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title16-pl119-154-20261214/index.html",
+        "en": "source-releases/us-title16-pl119-154-20261214/en/index.html",
+        "zh": "source-releases/us-title16-pl119-154-20261214/zh/index.html",
+        "es": "source-releases/us-title16-pl119-154-20261214/es/index.html"
+      },
+      "sourceSnapshots": 4461,
+      "sitemapURLs": 4465
+    }
+  ],
+  "textOnly": true,
+  "pdfsProvided": false,
+  "imagesProvided": false,
+  "machineTranslation": false,
+  "allFourPublisherIntegrationsInEveryHTML": true,
+  "GTMNoscriptInEveryHTML": true,
+  "localPreviewGuardBeforeIntegrations": true,
+  "sharedBookBanner": "https://nanalab.kr/src_cdn/banner/astra.js",
+  "nationalCompletenessCertified": false,
+  "currentLegalForceCertified": false
+}

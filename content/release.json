@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "repository": "world-law-us-03",
+  "asOf": "2026-12-14T14:31:00.355258+00:00",
+  "codeTitle": 16,
+  "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+  "positiveLawTitleMetadataObserved": false,
+  "newCatalogPath": "catalog-shards/us-title16-pl119-154-20261214.json",
+  "newCatalogSha256": "15d3d1d5e8ed9544ff213efc145406ccdb4eac3600fc3ceaa206598051cc82bf",
+  "newSourceReviewSha256": "49c9e4602fd516984ab35d1ef2f72603ef6a3f82e7fc8bca3c2f81ca824d06b4",
+  "newRendererSha256": "71ec1296e672a66cdde7756cebf3ee31cff5a579b393a560ad668fe9d738a70d",
+  "newPinsSha256": "191c032422b1fa048cbefa4c6d254845864d2320e155c6a5c70e4e54e7744645",
+  "sourceTemplateHashes": {
+    "templates/page-prefix.tpl": "98558f9b787ff21c4c962e653fa1b6492c34a4754d19573f2f2a2b34fc587591",
+    "templates/page-suffix.tpl": "ddd770fbbc06f53b03ceeb12d82457cb706a0c42bf155fd34036b82104e6ae92",
+    "style.css": "c22e1e0253c57631f7924f0aae44ab48e616627b280a2f6db80f84146c796e9e",
+    "us-structured.css": "cb7d1453df256e82833eb327c86509f6d2cccab0780af0a683b29b3f059a4fc8"
+  },
+  "initialRepositoryCommit": "995afd604453b7054f62be347373b95de4b30894",
+  "initialReadmePrefixSHA256": "917bd201ea3dbffe1db2b084878de780fe75cbb91fa88d5006e8b4231599a316",
+  "initialReadmePrefixBytes": 73,
+  "sourceReleasePath": "source-releases/us-title16-pl119-154-20261214/",
+  "sourceSnapshots": 4461,
+  "sourceBodyHashes": 4432,
+  "newWordingsNotPreviouslyInUSDirectory": 4422,
+  "privateSourceCorruptionChecks": 141,
+  "sourceReuseScope": "Government legislative text and factual source identification only; underlying private works are not copied or licensed.",
+  "currentLegalForceCertified": false,
+  "humanLegalReview": false
+}

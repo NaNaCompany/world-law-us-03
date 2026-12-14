@@ -1,0 +1,903 @@
+{
+  "schemaVersion": 1,
+  "renderer": "uslm-appendix-text-v18-title18a",
+  "sourceXMLSha256": "fcc5809f248e3b1cea51546bf65c2d961b2c5bf4ca567a76012f64aa38e6eda1",
+  "records": [
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/91/538/s1|b95efc84d8b60500fa7b74e4c2671ad9e9880ae7e0010ec3ce87da52d95fc3d3",
+      "sourceIdentifier": "/us/usc/t18a/pl/91/538/s1",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[1]/section[1]",
+      "sourceSubtreeXMLSha256": "b95efc84d8b60500fa7b74e4c2671ad9e9880ae7e0010ec3ce87da52d95fc3d3",
+      "sourceTreeSha256": "fb312298eb1092bc492cc8979d965d84a965f7a635b1abc7fae737b6d9f81b84",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/91/538/s1/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/91/538/s2|d78e0bbe8a469626cdc7f0979391589dc0ba2fc854b389512e7d45bdf1d58375",
+      "sourceIdentifier": "/us/usc/t18a/pl/91/538/s2",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[1]/section[2]",
+      "sourceSubtreeXMLSha256": "d78e0bbe8a469626cdc7f0979391589dc0ba2fc854b389512e7d45bdf1d58375",
+      "sourceTreeSha256": "e153c8cf07ec60105e3c08ecde87d4e7a3ff1abf26de5cae5801d9aa661b02d5",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/91/538/s2/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/91/538/s3|a8826affc389eb1e6f44c0c3752ba056d6d3b445a4375e74e84662f0b7b95d4a",
+      "sourceIdentifier": "/us/usc/t18a/pl/91/538/s3",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[1]/section[3]",
+      "sourceSubtreeXMLSha256": "a8826affc389eb1e6f44c0c3752ba056d6d3b445a4375e74e84662f0b7b95d4a",
+      "sourceTreeSha256": "107a9f573784ffd195484709d8aded4efe4ea5852eb54252b361d966fe2ffb54",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/91/538/s3/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/91/538/s4|ca3916f5b14c2e0ee6bc9534a188302350641c1c11cbed5b5f6eac9ce24cfe45",
+      "sourceIdentifier": "/us/usc/t18a/pl/91/538/s4",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[1]/section[4]",
+      "sourceSubtreeXMLSha256": "ca3916f5b14c2e0ee6bc9534a188302350641c1c11cbed5b5f6eac9ce24cfe45",
+      "sourceTreeSha256": "f71caf80d26cb116261c116dd3cab63b07166fc77d355eb650726d0f15e03f33",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/91/538/s4/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/91/538/s5|d5618f93749f551fac667c2e6ab9e17c7274e525b208a0abaa13528e75f57981",
+      "sourceIdentifier": "/us/usc/t18a/pl/91/538/s5",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[1]/section[5]",
+      "sourceSubtreeXMLSha256": "d5618f93749f551fac667c2e6ab9e17c7274e525b208a0abaa13528e75f57981",
+      "sourceTreeSha256": "d38f565ace5172d6e641a8d18dccdcf48b676ddf33ae0cfed8cf631e2e8b2538",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/91/538/s5/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/91/538/s6|fc46b3298521cac5e8e816b1f5e683c9a2bb0387c0e4dd60458c7f45ab9a1f3a",
+      "sourceIdentifier": "/us/usc/t18a/pl/91/538/s6",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[1]/section[6]",
+      "sourceSubtreeXMLSha256": "fc46b3298521cac5e8e816b1f5e683c9a2bb0387c0e4dd60458c7f45ab9a1f3a",
+      "sourceTreeSha256": "6855b523b23643b6946e5dd4daf1e40c43f7e00bacc56d39ac6f8cf5ae9d9f98",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/91/538/s6/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/91/538/s7|a9a47afb4dbf8f6c6ed86d26266f4f844c1a1d805313daf594cc97bdfc5b97cb",
+      "sourceIdentifier": "/us/usc/t18a/pl/91/538/s7",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[1]/section[7]",
+      "sourceSubtreeXMLSha256": "a9a47afb4dbf8f6c6ed86d26266f4f844c1a1d805313daf594cc97bdfc5b97cb",
+      "sourceTreeSha256": "5e46de269b5b5163af51b6bf29ea6c2220dbc3d5077897f6002a82a1521a7598",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/91/538/s7/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/91/538/s8|2802400903d9978cc5e8c32dbf905b5f56aa7e30b274907e22ab9e646c91ead6",
+      "sourceIdentifier": "/us/usc/t18a/pl/91/538/s8",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[1]/section[8]",
+      "sourceSubtreeXMLSha256": "2802400903d9978cc5e8c32dbf905b5f56aa7e30b274907e22ab9e646c91ead6",
+      "sourceTreeSha256": "a3f9a05d793f0a573056812b7f73956c9c16b56b6ba01f8331ea8bda243f5c4b",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/91/538/s8/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/91/538/s9|fa01fac47bb11a89d20d03ffb45a659d3607c3a7499fc69b88cd1cdb5f8b5d9f",
+      "sourceIdentifier": "/us/usc/t18a/pl/91/538/s9",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[1]/section[9]",
+      "sourceSubtreeXMLSha256": "fa01fac47bb11a89d20d03ffb45a659d3607c3a7499fc69b88cd1cdb5f8b5d9f",
+      "sourceTreeSha256": "85c20c3632ead12bfdda61bd5c80ac61d0bf1d644ba572ed70fd3e0ef8432977",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/91/538/s9/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s9A|5dd0791a76536cd48a489af86fb4e62ba9ed0a04db2919f23c197ebd4fd2b0ea",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s9A",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[10]",
+      "sourceSubtreeXMLSha256": "5dd0791a76536cd48a489af86fb4e62ba9ed0a04db2919f23c197ebd4fd2b0ea",
+      "sourceTreeSha256": "d2bae59e64ac1aeeb1df557d114c20386b47f775f3a15df7874f9380df379cc2",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s9A/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s10|55996553a86c9b3cd14e6a023a3e086dae58bb654d2da64c0ca57ca80c21c0b5",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s10",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[11]",
+      "sourceSubtreeXMLSha256": "55996553a86c9b3cd14e6a023a3e086dae58bb654d2da64c0ca57ca80c21c0b5",
+      "sourceTreeSha256": "16076b9708418b21ad53a58ec3b60e405cfef40692f282829ca75bef464dfdb6",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s10/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s11|b795971c258507fc5b63a501f8d0d39c3ecf9ff8df96e520f6e08713cb942c2c",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s11",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[12]",
+      "sourceSubtreeXMLSha256": "b795971c258507fc5b63a501f8d0d39c3ecf9ff8df96e520f6e08713cb942c2c",
+      "sourceTreeSha256": "8927609a9294f8e2965dc578a96d3108410ea831801fcfb496febc3aa11095e1",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s11/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s12|54a6a3118c86b4f30dfe3ea09f03cec7f536f3dcc03f68bf7eeed9ba09f25753",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s12",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[13]",
+      "sourceSubtreeXMLSha256": "54a6a3118c86b4f30dfe3ea09f03cec7f536f3dcc03f68bf7eeed9ba09f25753",
+      "sourceTreeSha256": "8225d7bbc9d4bca0e5feccf3bb335555697ba1db413694b89eaee0cbfec4e975",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s12/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s13|ee899e6444125b56584095d9694597d1ee291193959a2e20e8b93c62a2a83c76",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s13",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[14]",
+      "sourceSubtreeXMLSha256": "ee899e6444125b56584095d9694597d1ee291193959a2e20e8b93c62a2a83c76",
+      "sourceTreeSha256": "4ca1cd2fbcaa3028fa6db8101a81023f5deb14546aa25620a1200411760fda3d",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s13/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s14|4c45e74909ffe4e127f4b3b15b048673cf2c915b684e28724bd3c4309924aa52",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s14",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[15]",
+      "sourceSubtreeXMLSha256": "4c45e74909ffe4e127f4b3b15b048673cf2c915b684e28724bd3c4309924aa52",
+      "sourceTreeSha256": "681514243ee5df0998f34cf1d1157840f574736bc86c0e8be31a9b3a7a9abe85",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s14/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s15|59f1697348a2d6e1533db96bf642d54607469fc9c1b288623458b7cee45c0706",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s15",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[16]",
+      "sourceSubtreeXMLSha256": "59f1697348a2d6e1533db96bf642d54607469fc9c1b288623458b7cee45c0706",
+      "sourceTreeSha256": "6697952f01c52229cc34c281b8b64f2ddeb67a7e8ff50a2bd538b6f4e8eb7adc",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s15/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s16|6482492f412f1919590f33d47f2063b69b72b4e50112b61c22cbdce7f1963141",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s16",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[17]",
+      "sourceSubtreeXMLSha256": "6482492f412f1919590f33d47f2063b69b72b4e50112b61c22cbdce7f1963141",
+      "sourceTreeSha256": "8fadc394db3b42374ddea03e209310e99c4a3afbfeeeb0a1844cbc702b41fd95",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s16/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s1|f7036b3592dc74ce310ba4ca78c43c4b517c10fa10ff127cb2efac1362d72403",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s1",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[1]",
+      "sourceSubtreeXMLSha256": "f7036b3592dc74ce310ba4ca78c43c4b517c10fa10ff127cb2efac1362d72403",
+      "sourceTreeSha256": "683d130d28311d293ed4d80f1cd8c23b141c423e1246caa7b3e0c529e9672e7a",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s1/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s2|4a71acdc9ba90405a877d64488d5b4661011c9efc9310a1ac5c5a1cf0070bbce",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s2",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[2]",
+      "sourceSubtreeXMLSha256": "4a71acdc9ba90405a877d64488d5b4661011c9efc9310a1ac5c5a1cf0070bbce",
+      "sourceTreeSha256": "316478e82550ae44c40cf522c0c9da4c3f5374798e1132cec8ac8694970e6758",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s2/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s3|52902eeea3da2bf6a603deeb74dda9cbebbebccf34d03275f7fa46173953244e",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s3",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[3]",
+      "sourceSubtreeXMLSha256": "52902eeea3da2bf6a603deeb74dda9cbebbebccf34d03275f7fa46173953244e",
+      "sourceTreeSha256": "0490f79eaa88f1b1f95291f6464b0a04dc2f13dfe03f6164b7621a9a045a90a0",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s3/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s4|dfb73411276c1d6ae37437fae19665e1d89435e83ce09259a2add8e8834c83ac",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s4",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[4]",
+      "sourceSubtreeXMLSha256": "dfb73411276c1d6ae37437fae19665e1d89435e83ce09259a2add8e8834c83ac",
+      "sourceTreeSha256": "2f1728da872ec58ad96caa1415071b48e663eed5f85af5edd572ba5d904aef31",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s4/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s5|a6d3cbec43cad97e6b65354bda633e2faefa3868fde52e88ba5f0b35144fdc92",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s5",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[5]",
+      "sourceSubtreeXMLSha256": "a6d3cbec43cad97e6b65354bda633e2faefa3868fde52e88ba5f0b35144fdc92",
+      "sourceTreeSha256": "94ce3c512f61ec61dff515af17ec5cc4288ec0742f66a8c7cb4b582191aa1619",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s5/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s6|d91719be65233101e83369cb534acd33e723f14100c5991ea1c24556c07051fe",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s6",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[6]",
+      "sourceSubtreeXMLSha256": "d91719be65233101e83369cb534acd33e723f14100c5991ea1c24556c07051fe",
+      "sourceTreeSha256": "d3f474ce071c0eb2333be3497132c585178479025a9fa7ed773a65c0301b4123",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s6/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s7|7cf48ceaeb52bf6c021ae7b529b63646ed05ba410e3aeef84f87de12b9c9b5ce",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s7",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[7]",
+      "sourceSubtreeXMLSha256": "7cf48ceaeb52bf6c021ae7b529b63646ed05ba410e3aeef84f87de12b9c9b5ce",
+      "sourceTreeSha256": "ec568b4dcdb36186286273b10af0667bd3e4de4d203de57811c733de046f9a22",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s7/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s8|82e3fbc74b1429eac249f69a326328781dcc565f42249d60f5fc2735c06b6407",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s8",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[8]",
+      "sourceSubtreeXMLSha256": "82e3fbc74b1429eac249f69a326328781dcc565f42249d60f5fc2735c06b6407",
+      "sourceTreeSha256": "a025f8f13f213f04b2be9cca43ad98dcaa5fd2294ff2caf0fe5f524e6ee6a4c3",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s8/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/pl/96/456/s9|2249fd6d881a9cc349caa1ad5eba799348965d43134af2ea3441a622ec26dc37",
+      "sourceIdentifier": "/us/usc/t18a/pl/96/456/s9",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/compiledAct[2]/section[9]",
+      "sourceSubtreeXMLSha256": "2249fd6d881a9cc349caa1ad5eba799348965d43134af2ea3441a622ec26dc37",
+      "sourceTreeSha256": "a4c082ce310fc8c040f8540f49998fdec5da8e5617ac4ab208b8e0497b7ba493",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/pl/96/456/s9/",
+      "candidateKind": "compiled-act-section"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule1|394abba32ec25bf316d31556e28a24722717ad55b86fbaed216f2748b6c1e255",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule1",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[1]/courtRule[1]",
+      "sourceSubtreeXMLSha256": "394abba32ec25bf316d31556e28a24722717ad55b86fbaed216f2748b6c1e255",
+      "sourceTreeSha256": "0369cad39ea2361a7f116c1f697c62e973b3845ba35807ffa90f2656425a5f56",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tI/rule1/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule2|d5ec9fdb2ed531120e2d5dc424e64a1e16deb7e2d05b71d2297c4f44b2dea152",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule2",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[1]/courtRule[2]",
+      "sourceSubtreeXMLSha256": "d5ec9fdb2ed531120e2d5dc424e64a1e16deb7e2d05b71d2297c4f44b2dea152",
+      "sourceTreeSha256": "a474bcb6e513dbdd368baddf5c70f120a601e6e36ddd14a0acea1714ad2c509f",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tI/rule2/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule3|51af932283db384507073acd11e49c892684c4fbd9a590b1c110540997174a67",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule3",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[2]/courtRule[1]",
+      "sourceSubtreeXMLSha256": "51af932283db384507073acd11e49c892684c4fbd9a590b1c110540997174a67",
+      "sourceTreeSha256": "d3f9a1930a253649c15a9a005c75493791e4890ef51d5d425b53dd08a0c91599",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tII/rule3/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule4|a91710abd60470fa504d2f8ebb800da5962353499c9adc80958d0c596d8e2e97",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule4",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[2]/courtRule[2]",
+      "sourceSubtreeXMLSha256": "a91710abd60470fa504d2f8ebb800da5962353499c9adc80958d0c596d8e2e97",
+      "sourceTreeSha256": "bcbc6e27074b799feff7af5c62a31bdd1a8dcf91a2f278d31b887c31dbf0b91d",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tII/rule4/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule4.1|7ff67dbd3fdd208cc66c9dc269cda2703b7c91c6dc456be307bd24095c3129f6",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule4.1",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[2]/courtRule[3]",
+      "sourceSubtreeXMLSha256": "7ff67dbd3fdd208cc66c9dc269cda2703b7c91c6dc456be307bd24095c3129f6",
+      "sourceTreeSha256": "915b11ea3df87adf8705de85dfdca1eaa6adf0fdbe1db000f94086059c74da51",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tII/rule4.1/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule5|784b9f858faae3f003dcd89dcd279e2dac2f839e8eeff9e217ad81250bd438d2",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule5",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[2]/courtRule[4]",
+      "sourceSubtreeXMLSha256": "784b9f858faae3f003dcd89dcd279e2dac2f839e8eeff9e217ad81250bd438d2",
+      "sourceTreeSha256": "e90ab2835d60be8fdcaf800889b475f77f011daa16a1dbd31d70bc1085827407",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tII/rule5/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule5.1|505d95b6dcc5cb8cd85f2638e68f24832497a01b854048e2db053146b6c99c00",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule5.1",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[2]/courtRule[5]",
+      "sourceSubtreeXMLSha256": "505d95b6dcc5cb8cd85f2638e68f24832497a01b854048e2db053146b6c99c00",
+      "sourceTreeSha256": "64a25d10e14bbb7e1205f7b7482f38ae70ee54e7c2f8fbaf475c65f35756ac81",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tII/rule5.1/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule6|e4df14cb1d3f6792169b4b4c9206fb29409ce7253b542ed9772216f451dd7aaa",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule6",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[3]/courtRule[1]",
+      "sourceSubtreeXMLSha256": "e4df14cb1d3f6792169b4b4c9206fb29409ce7253b542ed9772216f451dd7aaa",
+      "sourceTreeSha256": "46528439165d74eeb2cb92ab0d36675d2cc3a5828de7b1a1da026bfa60a3c3e1",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIII/rule6/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule7|7e05753f9cddb20e1e5df5209642458b519ed92424ba80af13b7f7090a5d91d7",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule7",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[3]/courtRule[2]",
+      "sourceSubtreeXMLSha256": "7e05753f9cddb20e1e5df5209642458b519ed92424ba80af13b7f7090a5d91d7",
+      "sourceTreeSha256": "b1b887ab108fe37555670d45e2bfa1b7de48fbc4fa3711fd89651abef65c2e14",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIII/rule7/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule8|63fc7d8dad50b5752693f2cd135f5e2af482c49666e21c749b1333f2671cd407",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule8",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[3]/courtRule[3]",
+      "sourceSubtreeXMLSha256": "63fc7d8dad50b5752693f2cd135f5e2af482c49666e21c749b1333f2671cd407",
+      "sourceTreeSha256": "61c36d234c2fe3bb4374321ada3856b92ebf1eb1a40b44892501fa452ceee126",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIII/rule8/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule9|1ec2f32e8b76aab677751f8e805ce69b790f34bd2a0d5a9a4b014689f743d35b",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule9",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[3]/courtRule[4]",
+      "sourceSubtreeXMLSha256": "1ec2f32e8b76aab677751f8e805ce69b790f34bd2a0d5a9a4b014689f743d35b",
+      "sourceTreeSha256": "579a0632b718e5f65ff7f0c8822606d721c745ef81e9c17ca91e3f83b154cc61",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIII/rule9/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule15|09b32f26fc04658a21119af43deb584e1a9a71ca771e456718a3d99e9e094a0f",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule15",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[10]",
+      "sourceSubtreeXMLSha256": "09b32f26fc04658a21119af43deb584e1a9a71ca771e456718a3d99e9e094a0f",
+      "sourceTreeSha256": "e24d2e559d12b62aba61bec2c735223e1ed815196738758b8b64e857c28f7cdd",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule15/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule16|311d44b7ac0a71ad0a00913cb93dcf6b0ce7c15a6edd2250cba82307f8b22498",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule16",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[11]",
+      "sourceSubtreeXMLSha256": "311d44b7ac0a71ad0a00913cb93dcf6b0ce7c15a6edd2250cba82307f8b22498",
+      "sourceTreeSha256": "f423f339ea6a2392cfad96aed7da64159a59f8327da94ae463678a27aa346ba1",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule16/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule16.1|29bb3ff7348bbbe3e9fb57ba90cc5cd5649b56b9a1d829aca0773f259f1ad5da",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule16.1",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[12]",
+      "sourceSubtreeXMLSha256": "29bb3ff7348bbbe3e9fb57ba90cc5cd5649b56b9a1d829aca0773f259f1ad5da",
+      "sourceTreeSha256": "e4abeb80b988cf88ceae13856185360997338c9c53b15b800132174dd930750e",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule16.1/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule17|c8c4c58710b09c41d1b3b0d685535c65c2ba1853ae173b9f1589cc92cbe300dd",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule17",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[13]",
+      "sourceSubtreeXMLSha256": "c8c4c58710b09c41d1b3b0d685535c65c2ba1853ae173b9f1589cc92cbe300dd",
+      "sourceTreeSha256": "aa18862a38ce427bbb4b44db8744850cc67dfe1688e94f620ca27aedefb522d0",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule17/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule17.1|be5c025d38f2072e0a947827aa0126ca908d5fbb24e0f76f7fa01257997361d0",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule17.1",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[14]",
+      "sourceSubtreeXMLSha256": "be5c025d38f2072e0a947827aa0126ca908d5fbb24e0f76f7fa01257997361d0",
+      "sourceTreeSha256": "a4d90d29e0c216cc930065522c1bfb96f0ff0d065ba046d10ec2ee1957d4770c",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule17.1/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule10|2f89f3cfc01860f269b3b927ac2a8bff8bbb60513b035a12e960e7e2d6eab82e",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule10",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[1]",
+      "sourceSubtreeXMLSha256": "2f89f3cfc01860f269b3b927ac2a8bff8bbb60513b035a12e960e7e2d6eab82e",
+      "sourceTreeSha256": "0677444a1b4efbdb913254a42f1cab2f6b6123c3f8f0324f134281b2e63c5f45",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule10/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule11|b05a5eccdc539c7a30fad757ca7244a0439026066059c026a8f045f753552cbb",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule11",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[2]",
+      "sourceSubtreeXMLSha256": "b05a5eccdc539c7a30fad757ca7244a0439026066059c026a8f045f753552cbb",
+      "sourceTreeSha256": "ccbf871baf7816ae953ab3f01fea791c1ab69b0c7916ea3c563018bf8ccc3b02",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule11/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule12|ef2113e929ae65002af5954ef70153e4648b4be8b267136c0f13c0288829cfee",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule12",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[3]",
+      "sourceSubtreeXMLSha256": "ef2113e929ae65002af5954ef70153e4648b4be8b267136c0f13c0288829cfee",
+      "sourceTreeSha256": "5434a97332c5ccca491ce1e832d55d8a9cd7a22c639626cbfe888a51cc45d6da",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule12/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule12.1|ae16af1aa6463ab4e53bd4d7cf7340fa767735b8b2d15d37361272d74d5fc81d",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule12.1",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[4]",
+      "sourceSubtreeXMLSha256": "ae16af1aa6463ab4e53bd4d7cf7340fa767735b8b2d15d37361272d74d5fc81d",
+      "sourceTreeSha256": "e2773018f8574004532115e9ee38c68dbb267e820e8ee87a72a436c3cff44e8c",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule12.1/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule12.2|a80ab95207e789c329e9101767a0f0bb69cc524e4d64b1956b80bf44117ad97f",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule12.2",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[5]",
+      "sourceSubtreeXMLSha256": "a80ab95207e789c329e9101767a0f0bb69cc524e4d64b1956b80bf44117ad97f",
+      "sourceTreeSha256": "336fd6efd20c63521bb8a6f700a31ace8a2ac69cf8f233855dae8f118e0df7db",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule12.2/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule12.3|2307bd520c7bd0628459d61fc15c9712c145477f2539144e93b556169ec14efc",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule12.3",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[6]",
+      "sourceSubtreeXMLSha256": "2307bd520c7bd0628459d61fc15c9712c145477f2539144e93b556169ec14efc",
+      "sourceTreeSha256": "266c6002f01a81160830f62099cde37be937bd8db479d45ba6dbab3657cfa73f",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule12.3/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule12.4|416e392173072cdcaea6237465582db24a390f68333da14b4af5fb5edc2e6237",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule12.4",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[7]",
+      "sourceSubtreeXMLSha256": "416e392173072cdcaea6237465582db24a390f68333da14b4af5fb5edc2e6237",
+      "sourceTreeSha256": "f0eb24c2f99f4b54dca22194b5d3885d9839f20949cc383c9cb23068bf8ea957",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule12.4/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule13|11746009739c5299619835a47a4a5e5da81ddc3339371ac07a71f1d483abf2ec",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule13",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[8]",
+      "sourceSubtreeXMLSha256": "11746009739c5299619835a47a4a5e5da81ddc3339371ac07a71f1d483abf2ec",
+      "sourceTreeSha256": "6fd1034ae7b9b902a92723b7cc5eb43c6d535928016558e6b777685956a04a9c",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule13/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule14|4a103bc2d510b83f77fc5c743479a89f1a740c620d720580384ce55f7acadb4c",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule14",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[4]/courtRule[9]",
+      "sourceSubtreeXMLSha256": "4a103bc2d510b83f77fc5c743479a89f1a740c620d720580384ce55f7acadb4c",
+      "sourceTreeSha256": "a985896593798b4fdd16e47d9c80d4b688fbcae6cb2123d5352bbe12c6f5ed11",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIV/rule14/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule18|ff135e8757d4948063b2c101efa369d2d73aee3211f740baf1903e79eca13dbf",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule18",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[5]/courtRule[1]",
+      "sourceSubtreeXMLSha256": "ff135e8757d4948063b2c101efa369d2d73aee3211f740baf1903e79eca13dbf",
+      "sourceTreeSha256": "a73da169faff7e2316d884c1cd4ce554c695fb25aa7d272da7645738ca885803",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tV/rule18/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule20|1c0a989404dff3ceab80a2f5e13359c1924312426b77a115241eaf8ecf60cd21",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule20",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[5]/courtRule[3]",
+      "sourceSubtreeXMLSha256": "1c0a989404dff3ceab80a2f5e13359c1924312426b77a115241eaf8ecf60cd21",
+      "sourceTreeSha256": "84a3f20e32578752f9119046a54a17f5bc28483b8673dd3436e829192b2312de",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tV/rule20/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule21|fe10c47b188cd97593d4d561ce88f741001e0445dad83328b8e6276447026df1",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule21",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[5]/courtRule[4]",
+      "sourceSubtreeXMLSha256": "fe10c47b188cd97593d4d561ce88f741001e0445dad83328b8e6276447026df1",
+      "sourceTreeSha256": "8403b1bfdac6f2de7527bef944e997118c4d64acefef6cc7887dc696b4b1ae07",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tV/rule21/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule29|9884c33b69e5d466ed08c727238d177c396260c03dcdc47e4c9e63d093344ad6",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule29",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[6]/courtRule[10]",
+      "sourceSubtreeXMLSha256": "9884c33b69e5d466ed08c727238d177c396260c03dcdc47e4c9e63d093344ad6",
+      "sourceTreeSha256": "8c1b2f2bf59cd699ad68e53d9d93a4d377c438799c1dcf5d6b16cbb8d4957981",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVI/rule29/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule29.1|3ce7604b2af41e4e8f97b761e7a008881ad175008d96491459400c553900a7a3",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule29.1",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[6]/courtRule[11]",
+      "sourceSubtreeXMLSha256": "3ce7604b2af41e4e8f97b761e7a008881ad175008d96491459400c553900a7a3",
+      "sourceTreeSha256": "3794f722982eb1f1a8e7eb34e0aab321f1405af7804f947841376268eeb12676",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVI/rule29.1/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule30|f578527f8347d050c0fa13966a8537217f7622c325763b424f72020e4cf6fe38",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule30",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[6]/courtRule[12]",
+      "sourceSubtreeXMLSha256": "f578527f8347d050c0fa13966a8537217f7622c325763b424f72020e4cf6fe38",
+      "sourceTreeSha256": "af44570660292fcd0f53aee4b6e2ec08e469975d0880fcbbe9f3467fbe48b9b1",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVI/rule30/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule31|5ba6b5999748288ae6b608165bf69c456de78a42a4fe251cf849b48a26fe4cc1",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule31",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[6]/courtRule[13]",
+      "sourceSubtreeXMLSha256": "5ba6b5999748288ae6b608165bf69c456de78a42a4fe251cf849b48a26fe4cc1",
+      "sourceTreeSha256": "7813289e8fe16648d54a03ebb7dc06499b933c8b44494030d7657a20a3719e0d",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVI/rule31/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule23|59aad50d4e10143061b44e2b98fcf7bcda4790c29a5cfac664f19cb2a3419c44",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule23",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[6]/courtRule[1]",
+      "sourceSubtreeXMLSha256": "59aad50d4e10143061b44e2b98fcf7bcda4790c29a5cfac664f19cb2a3419c44",
+      "sourceTreeSha256": "0c268d3bc269a632dca27fcd577b56a4ac0bc24e2ffb67034d6ace2bf5d90636",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVI/rule23/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule24|a22aafa7f829051dc0e3eadfd48cfadc2ecf55ae69dece83d496fb5bc1fce33a",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule24",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[6]/courtRule[2]",
+      "sourceSubtreeXMLSha256": "a22aafa7f829051dc0e3eadfd48cfadc2ecf55ae69dece83d496fb5bc1fce33a",
+      "sourceTreeSha256": "10a11e1a60d6367b437416cdcfc6535d5e00fbd3de298c032f04877fe2fb8a70",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVI/rule24/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule25|0b18eec92cc52de5c3fa1b40492e3a3b32afbc89c5d61dc6d5667c6bc6d5c6f9",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule25",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[6]/courtRule[3]",
+      "sourceSubtreeXMLSha256": "0b18eec92cc52de5c3fa1b40492e3a3b32afbc89c5d61dc6d5667c6bc6d5c6f9",
+      "sourceTreeSha256": "11fdb9db575fba107ca36409f7865e3a67c3c1b76aae0c888fade911256d42ac",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVI/rule25/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule26|2224df4babb052f9d2b1390b6942987673e85b4ca0e128efe17155b8f194d6d9",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule26",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[6]/courtRule[4]",
+      "sourceSubtreeXMLSha256": "2224df4babb052f9d2b1390b6942987673e85b4ca0e128efe17155b8f194d6d9",
+      "sourceTreeSha256": "f0c1473947a1ec0288e7e33831da9f2efc7104257abe45eea46a24fd954b597a",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVI/rule26/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule26.1|9270c03cbe2e4599058f6b7449404c0163473e900345b686a3e773dfa14357da",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule26.1",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[6]/courtRule[5]",
+      "sourceSubtreeXMLSha256": "9270c03cbe2e4599058f6b7449404c0163473e900345b686a3e773dfa14357da",
+      "sourceTreeSha256": "63bbf9e7dd0de6facc3c0d747cc56b2004e7ae46053775ee6ace52768f618719",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVI/rule26.1/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule26.2|22aad8bafc0bc447a330c7f0078cab2663a4c8760cf420ed8935c4eaa1cb2721",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule26.2",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[6]/courtRule[6]",
+      "sourceSubtreeXMLSha256": "22aad8bafc0bc447a330c7f0078cab2663a4c8760cf420ed8935c4eaa1cb2721",
+      "sourceTreeSha256": "a0a5482a85a6e6e9828ced132bd8cd93295720fa9d7ecab269cd63abafb4dcb4",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVI/rule26.2/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule26.3|9ce5165f1157b8abede19eb5e4e1bd3ac0e8552bb1a94da581dec5475e608c0a",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule26.3",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[6]/courtRule[7]",
+      "sourceSubtreeXMLSha256": "9ce5165f1157b8abede19eb5e4e1bd3ac0e8552bb1a94da581dec5475e608c0a",
+      "sourceTreeSha256": "050cbfea4b2214b91537ffb5599c0eb7bf7dda2560f47cf3350b73729657ba94",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVI/rule26.3/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule27|9d033895f3cb1e3615e64fdf525f9c31bc770d849b1a1b84bdda51e86f0168b5",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule27",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[6]/courtRule[8]",
+      "sourceSubtreeXMLSha256": "9d033895f3cb1e3615e64fdf525f9c31bc770d849b1a1b84bdda51e86f0168b5",
+      "sourceTreeSha256": "4afa95e799970b3830ba49d37784a9341cbd2ea3ae90495033fbc6add7e3811f",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVI/rule27/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule28|25f8cc6e7ff41c51f94f018927b67f3bc10f25060ed69effb4fe97bc5834a856",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule28",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[6]/courtRule[9]",
+      "sourceSubtreeXMLSha256": "25f8cc6e7ff41c51f94f018927b67f3bc10f25060ed69effb4fe97bc5834a856",
+      "sourceTreeSha256": "d53ede613546840db35d962d490a5783287c6feb2ff920fce488803218a97709",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVI/rule28/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule32|9591b0569282cfb449558f62b3a1586e38c3dd54ded769ea65d703c4fff58e56",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule32",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[7]/courtRule[1]",
+      "sourceSubtreeXMLSha256": "9591b0569282cfb449558f62b3a1586e38c3dd54ded769ea65d703c4fff58e56",
+      "sourceTreeSha256": "ea35eb52aa2c35247e9bd14dd413cdfdc18820af87696553796308db740c4a9f",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVII/rule32/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule32.1|81d84fcf5184dd881967f4be2070b6b04783df47584684c226ed4c22c847b441",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule32.1",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[7]/courtRule[2]",
+      "sourceSubtreeXMLSha256": "81d84fcf5184dd881967f4be2070b6b04783df47584684c226ed4c22c847b441",
+      "sourceTreeSha256": "8db7c8ed7ef42cff63352a58fbd807a40a6a15033e436f94e3e90bc42e58469a",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVII/rule32.1/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule32.2|a50a3739e8041a93e6cd7cee95107fb954d3bd0b03fb749fd7a4f0ca32ca46d7",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule32.2",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[7]/courtRule[3]",
+      "sourceSubtreeXMLSha256": "a50a3739e8041a93e6cd7cee95107fb954d3bd0b03fb749fd7a4f0ca32ca46d7",
+      "sourceTreeSha256": "e512e78059b525c7b953f1843f947dba6c3ad0da580be64d32963c7119b99f95",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVII/rule32.2/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule33|2b468030abd68a8a92664cf562aaf30cf1662b0a374043f6c02c5e666ed42e91",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule33",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[7]/courtRule[4]",
+      "sourceSubtreeXMLSha256": "2b468030abd68a8a92664cf562aaf30cf1662b0a374043f6c02c5e666ed42e91",
+      "sourceTreeSha256": "8f727d67a8217b32bc821f3c37dffc3bf438747d0d1b74484a3c19c1936d7441",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVII/rule33/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule34|2d4e6f976a28078b18739b2c1d7ffad7f5ef5e64783d4e55103039b9d7c317af",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule34",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[7]/courtRule[5]",
+      "sourceSubtreeXMLSha256": "2d4e6f976a28078b18739b2c1d7ffad7f5ef5e64783d4e55103039b9d7c317af",
+      "sourceTreeSha256": "95dffc2f22b4695e8b4d303028cc89ddfdefee73987aae6c4b814090104af43b",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVII/rule34/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule35|257a1e48c2274ffdebc5fb304cfcb853b24756e7b874c0df187cbcc024feaa36",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule35",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[7]/courtRule[6]",
+      "sourceSubtreeXMLSha256": "257a1e48c2274ffdebc5fb304cfcb853b24756e7b874c0df187cbcc024feaa36",
+      "sourceTreeSha256": "984f6fa9d157938a797b55d6825742a3c2227fc94b90b61e06bdc76d4c82505a",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVII/rule35/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule36|42a59fe081aff5085f2bbd225386d7676bcb5b78c567ac7129f97beb1721f21f",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule36",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[7]/courtRule[7]",
+      "sourceSubtreeXMLSha256": "42a59fe081aff5085f2bbd225386d7676bcb5b78c567ac7129f97beb1721f21f",
+      "sourceTreeSha256": "ccdebfeecb867d91cb5e37b82b017a217c803c92d06cc7193d4d98d258ce5fe8",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVII/rule36/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule37|767ae0256662c78db597cd16e99b090e45ba24e55d0ff6c3a340abc2d892be29",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule37",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[7]/courtRule[8]",
+      "sourceSubtreeXMLSha256": "767ae0256662c78db597cd16e99b090e45ba24e55d0ff6c3a340abc2d892be29",
+      "sourceTreeSha256": "c7f56551136c733db3770263f7ac52add0f1defd7da91e76da4a26cfb3d6ff91",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVII/rule37/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule38|38e36adf804df20cd1e41c239c4baf70e25ff4e8dd052174e26e404e5fe99c7d",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule38",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[7]/courtRule[9]",
+      "sourceSubtreeXMLSha256": "38e36adf804df20cd1e41c239c4baf70e25ff4e8dd052174e26e404e5fe99c7d",
+      "sourceTreeSha256": "776b1cd5e686bd428e91c07e17b4edac81bcaf6fd6ea556ecfcfc98008f44562",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVII/rule38/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule40|7e16d58fec36936be73600bf0814f71dee70ba20dfdba3f46cdcb11b7b00fee5",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule40",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[8]/courtRule[1]",
+      "sourceSubtreeXMLSha256": "7e16d58fec36936be73600bf0814f71dee70ba20dfdba3f46cdcb11b7b00fee5",
+      "sourceTreeSha256": "37c009e40c46159261c07251993c79d9f2e21af84443496d88f0f3e0fed0c0ff",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVIII/rule40/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule41|86b31e1cef6638d70333d431bc87d03f43866f9dc56d628213b61aea298fe827",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule41",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[8]/courtRule[2]",
+      "sourceSubtreeXMLSha256": "86b31e1cef6638d70333d431bc87d03f43866f9dc56d628213b61aea298fe827",
+      "sourceTreeSha256": "6e0b4c0716c75abd870a3d7247456171b10691b284eff55cd1bb3c88f8713de0",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVIII/rule41/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule42|d3bdb26f93e696fca2573a5f1776247eebd9b5982da33c929e83093b90d66bbc",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule42",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[8]/courtRule[3]",
+      "sourceSubtreeXMLSha256": "d3bdb26f93e696fca2573a5f1776247eebd9b5982da33c929e83093b90d66bbc",
+      "sourceTreeSha256": "f09ad8a1ac3718eca3f16b3efd6f834847471a18fb6090b1e8dd37f5f5235179",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tVIII/rule42/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule51|c25b20f8218747f17b035e152dc01983445b91fd87ab3fa24f67d981826edccd",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule51",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[10]",
+      "sourceSubtreeXMLSha256": "c25b20f8218747f17b035e152dc01983445b91fd87ab3fa24f67d981826edccd",
+      "sourceTreeSha256": "849ad06500920f783f0d87c1bd4ce38518dd2ee9f09b74b358fc71a6ea762a26",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule51/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule52|fc6472f1f090e0207911853f230b36f65ec1f31f917315600bb50ea1cbb260dc",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule52",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[11]",
+      "sourceSubtreeXMLSha256": "fc6472f1f090e0207911853f230b36f65ec1f31f917315600bb50ea1cbb260dc",
+      "sourceTreeSha256": "700c2223d32383ef91b1f53ca58a40fbb6873a3cc82e6bf5abd57ac5db6e79bc",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule52/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule53|cb37461d92aba256936b826afec1104bc73c36388507c2a00974dbb61876db14",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule53",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[12]",
+      "sourceSubtreeXMLSha256": "cb37461d92aba256936b826afec1104bc73c36388507c2a00974dbb61876db14",
+      "sourceTreeSha256": "5d4cf024c7934a64820e2d9b5e8070b7f811e58dcb2c475f4742db48f6a1046a",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule53/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule55|dfc19c9b07155b1bf4bf6f6ebcc8e724517a7b3a9fc07f1cf7d5c4766b81b9c2",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule55",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[14]",
+      "sourceSubtreeXMLSha256": "dfc19c9b07155b1bf4bf6f6ebcc8e724517a7b3a9fc07f1cf7d5c4766b81b9c2",
+      "sourceTreeSha256": "ee0afab1bbbfacf15aa683857c457d902637109b9062948013f2a185610e404f",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule55/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule56|84f8da1d4d83d398b9f3f2a0d0e88e4e01bfb48eae3fcc916b19a2b01d81e2d9",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule56",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[15]",
+      "sourceSubtreeXMLSha256": "84f8da1d4d83d398b9f3f2a0d0e88e4e01bfb48eae3fcc916b19a2b01d81e2d9",
+      "sourceTreeSha256": "4bc86ec7440addc398e2e5a8f81165ca8b1119b2c4b0917200d0c7145b33d5b3",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule56/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule57|0d94fdc1b3f6c3c9c40219fa7cbd83e8867ce4c27747caa6d28442f7ad9c7a9e",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule57",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[16]",
+      "sourceSubtreeXMLSha256": "0d94fdc1b3f6c3c9c40219fa7cbd83e8867ce4c27747caa6d28442f7ad9c7a9e",
+      "sourceTreeSha256": "7fc8e10e52e0d4af68732ac06571394cfe5e56fb8489a3463197613777ee72f8",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule57/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule58|a600e066510b34b4b1574efed34d5b8766c063f2fb6095883f4386e501906a63",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule58",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[17]",
+      "sourceSubtreeXMLSha256": "a600e066510b34b4b1574efed34d5b8766c063f2fb6095883f4386e501906a63",
+      "sourceTreeSha256": "cf06681b4784a222dcb5428cd40df835ed64d94b51693306f72419272b2652f2",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule58/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule59|9e9f89c837a650393e70992fa2139ba0d979111feda674ee4e2dd7d24d0898a3",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule59",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[18]",
+      "sourceSubtreeXMLSha256": "9e9f89c837a650393e70992fa2139ba0d979111feda674ee4e2dd7d24d0898a3",
+      "sourceTreeSha256": "467cc13f31fe78508e51dc4f69a335c9304c197b0ff3c9516a0f1a6eba832de0",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule59/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule60|b48c153044bc0361875889482cacb1d01dfa8bcdb90163b81eda6856e814dc45",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule60",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[19]",
+      "sourceSubtreeXMLSha256": "b48c153044bc0361875889482cacb1d01dfa8bcdb90163b81eda6856e814dc45",
+      "sourceTreeSha256": "f333e2fec9dc9c2f48dd20fddb272fa6dc24306b9ef76af2d204ddc8b2121f72",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule60/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule43|a6b8ce0d1c10cd402796e2a77296b57cd95212c485280a269e25b4f584200c15",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule43",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[1]",
+      "sourceSubtreeXMLSha256": "a6b8ce0d1c10cd402796e2a77296b57cd95212c485280a269e25b4f584200c15",
+      "sourceTreeSha256": "8e5ea5e8a6583da0dcd2618448bf6ab14d16a4971070cd2bae83671daa22441e",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule43/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule61|42690de8bd4961fce20605dfbadbc838cb15cc7be791da91ffa71919ef48ece4",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule61",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[20]",
+      "sourceSubtreeXMLSha256": "42690de8bd4961fce20605dfbadbc838cb15cc7be791da91ffa71919ef48ece4",
+      "sourceTreeSha256": "2754a29b15b22a50bc3ff0e5330bda633067e95840d6627976b6674e2196bd20",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule61/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule62|440d4562200f0f902f7d07d7d9148e7813bbc2d405ee8140d4909d6e3302dac0",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule62",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[21]",
+      "sourceSubtreeXMLSha256": "440d4562200f0f902f7d07d7d9148e7813bbc2d405ee8140d4909d6e3302dac0",
+      "sourceTreeSha256": "620677ab56397f593e2bb0bff010f656309107ee0e2ec33b285375f17011d191",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule62/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule44|9234c9a24e3655d4c3efdb1c129464986313f50f7dd5731e90b6c0fe139f742e",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule44",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[2]",
+      "sourceSubtreeXMLSha256": "9234c9a24e3655d4c3efdb1c129464986313f50f7dd5731e90b6c0fe139f742e",
+      "sourceTreeSha256": "0e285397961e992d67d6f159cb74c715713a9407f976135300691d15224b04cf",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule44/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule45|3cad4c15debd4140c1fa2b91c22aa36b949dccce486a4c2ed7c2863cecb7be8b",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule45",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[3]",
+      "sourceSubtreeXMLSha256": "3cad4c15debd4140c1fa2b91c22aa36b949dccce486a4c2ed7c2863cecb7be8b",
+      "sourceTreeSha256": "40c1875cadf5376e5e578da3823699391e82a54e125972a3558b1674045fccf8",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule45/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule46|bfea4cb0005eb5e77cdf18db94133b0d6c02454bff5914d825e86c35bf5f3e13",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule46",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[4]",
+      "sourceSubtreeXMLSha256": "bfea4cb0005eb5e77cdf18db94133b0d6c02454bff5914d825e86c35bf5f3e13",
+      "sourceTreeSha256": "e6423ff15ec878177d596f3f7e92d1c38d038d750d77fe0bffd499ede7d56620",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule46/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule47|b96535a1dbe0a1b5f5cd3c874f2dc0fa4297e71eb8b09cd599c14f1e12361a94",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule47",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[5]",
+      "sourceSubtreeXMLSha256": "b96535a1dbe0a1b5f5cd3c874f2dc0fa4297e71eb8b09cd599c14f1e12361a94",
+      "sourceTreeSha256": "afa9593566386b1d94e978bcf3d70cd73a2bbe6391e72b0096c6259af4c14989",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule47/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule48|c3f6c5880fb0d6b7ace0487c69805bb4d3abc710a71d8186122eba91280b5dc5",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule48",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[6]",
+      "sourceSubtreeXMLSha256": "c3f6c5880fb0d6b7ace0487c69805bb4d3abc710a71d8186122eba91280b5dc5",
+      "sourceTreeSha256": "1a515004c82faa845085726e3b340b7d01e85ad94fdb11d4b3be8de88efa739a",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule48/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule49|e6c148a9268b9b73a162fd1e65677156f879c292e5b234768e7ccbdd1b4f5685",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule49",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[7]",
+      "sourceSubtreeXMLSha256": "e6c148a9268b9b73a162fd1e65677156f879c292e5b234768e7ccbdd1b4f5685",
+      "sourceTreeSha256": "64194c4f912ecd6529803d19bb9e3dc8e5116290c05e862fb98b19d170be35ec",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule49/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule49.1|846c12c04b36aedbfbba7b26133ca78e6496b50de98366f5987b63b8b7aba036",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule49.1",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[8]",
+      "sourceSubtreeXMLSha256": "846c12c04b36aedbfbba7b26133ca78e6496b50de98366f5987b63b8b7aba036",
+      "sourceTreeSha256": "1117f0668be3eaacc1339c8fb1a19068f333d0a212d3a9727bc911139304e664",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule49.1/",
+      "candidateKind": "federal-court-rule"
+    },
+    {
+      "sourceSnapshotIdentityKey": "/us/usc/t18a/courtRules/Crim/rule50|255ae604404399cdce454b0680af80c3911c106cb7f443cd1252912bdb7a5008",
+      "sourceIdentifier": "/us/usc/t18a/courtRules/Crim/rule50",
+      "sourceXPath": "/uscDoc[1]/appendix[1]/courtRules[1]/title[9]/courtRule[9]",
+      "sourceSubtreeXMLSha256": "255ae604404399cdce454b0680af80c3911c106cb7f443cd1252912bdb7a5008",
+      "sourceTreeSha256": "5b08a99450f390b424ec63f10a440096869be4e0ad7a5ce7dd39006b059a8b36",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t18a/courtRules/Crim/tIX/rule50/",
+      "candidateKind": "federal-court-rule"
+    }
+  ],
+  "approvedNewRetainedUSLMStructures": {
+    "courtRule": 73,
+    "level": 5
+  },
+  "retainedForeignNamespacesAllowed": false
+}

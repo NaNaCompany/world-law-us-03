@@ -4,21 +4,26 @@
   "publicBase": "https://nanalab.kr/world-law-us-03/",
   "counts": {
     "distinctCodeSections": 5863,
-    "sourceSnapshotRecords": 5863,
-    "sourceTitlePackages": 3,
-    "localNormativeBodyDocuments": 5857,
+    "distinctSourceIdentifiers": 5962,
+    "sourceSnapshotRecords": 5962,
+    "sourceTitlePackages": 4,
+    "codeTitlePackages": 3,
+    "appendixPackages": 1,
+    "compiledActSections": 26,
+    "federalCourtRules": 73,
+    "localNormativeBodyDocuments": 5956,
     "sourceExcerptDocuments": 6,
     "tableExcerptDocuments": 6,
     "figureExcerptDocuments": 0,
-    "localLawDocuments": 5863,
-    "localHtmlPages": 5882,
-    "sitemapUrls": 5882,
-    "immutableReleaseSitemapURLs": 5875,
-    "noteContainedSectionsNotCounted": 337,
-    "emptyStatusOnlySourceBlocksNotCounted": 726,
+    "localLawDocuments": 5962,
+    "localHtmlPages": 5986,
+    "sitemapUrls": 5986,
+    "immutableReleaseSitemapURLs": 5978,
+    "noteContainedSectionsNotCounted": 338,
+    "emptyStatusOnlySourceBlocksNotCounted": 731,
     "ruleReferencePlaceholdersNotCounted": 69
   },
-  "asOf": "2026-12-14T16:46:44.097446+00:00",
+  "asOf": "2026-12-14T17:52:24.916142+00:00",
   "languages": [
     "ko",
     "en",
@@ -31,7 +36,7 @@
     "zh": "zh/",
     "es": "es/"
   },
-  "sourceFamily": "OLRC-USLM-original-code-sections",
+  "sourceFamily": "OLRC-USLM-original-federal-legal-text",
   "officialRelease": "Online@119-154",
   "immutableReleaseDirectories": [
     {
@@ -69,6 +74,20 @@
       },
       "sourceSnapshots": 1252,
       "sitemapURLs": 1256
+    },
+    {
+      "base": "https://nanalab.kr/world-law-us-03/source-releases/us-title18a-pl119-154-20261215/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-03/source-releases/us-title18a-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title18a-pl119-154-20261215/index.html",
+        "en": "source-releases/us-title18a-pl119-154-20261215/en/index.html",
+        "zh": "source-releases/us-title18a-pl119-154-20261215/zh/index.html",
+        "es": "source-releases/us-title18a-pl119-154-20261215/es/index.html"
+      },
+      "sourceSnapshots": 99,
+      "compiledActSections": 26,
+      "federalCourtRules": 73,
+      "sitemapURLs": 103
     }
   ],
   "textOnly": true,
@@ -83,6 +102,7 @@
   "currentLegalForceCertified": false,
   "sourceFamilies": [
     "OLRC-USLM-nonpositive-law-code-sections",
-    "OLRC-USLM-positive-law-code-sections"
+    "OLRC-USLM-positive-law-code-sections",
+    "OLRC-USLM-compiled-Act-and-federal-court-rule-text"
   ]
 }

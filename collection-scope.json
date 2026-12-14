@@ -3,27 +3,28 @@
   "repository": "world-law-us-03",
   "publicBase": "https://nanalab.kr/world-law-us-03/",
   "counts": {
-    "distinctCodeSections": 5863,
-    "distinctSourceIdentifiers": 5962,
-    "sourceSnapshotRecords": 5962,
-    "sourceTitlePackages": 4,
-    "codeTitlePackages": 3,
+    "distinctCodeSections": 6736,
+    "distinctSourceIdentifiers": 6835,
+    "sourceSnapshotRecords": 6835,
+    "sourceTitlePackages": 5,
+    "codeTitlePackages": 4,
     "appendixPackages": 1,
     "compiledActSections": 26,
     "federalCourtRules": 73,
-    "localNormativeBodyDocuments": 5956,
-    "sourceExcerptDocuments": 6,
-    "tableExcerptDocuments": 6,
+    "localNormativeBodyDocuments": 6824,
+    "sourceExcerptDocuments": 11,
+    "tableExcerptDocuments": 11,
     "figureExcerptDocuments": 0,
-    "localLawDocuments": 5962,
-    "localHtmlPages": 5986,
-    "sitemapUrls": 5986,
-    "immutableReleaseSitemapURLs": 5978,
-    "noteContainedSectionsNotCounted": 338,
-    "emptyStatusOnlySourceBlocksNotCounted": 731,
-    "ruleReferencePlaceholdersNotCounted": 69
+    "localLawDocuments": 6835,
+    "localHtmlPages": 6864,
+    "sitemapUrls": 6864,
+    "immutableReleaseSitemapURLs": 6855,
+    "noteContainedSectionsNotCounted": 835,
+    "emptyStatusOnlySourceBlocksNotCounted": 968,
+    "ruleReferencePlaceholdersNotCounted": 69,
+    "externalScheduleReferencesNotCounted": 1
   },
-  "asOf": "2026-12-14T17:52:24.916142+00:00",
+  "asOf": "2026-12-14T18:55:01.846075+00:00",
   "languages": [
     "ko",
     "en",
@@ -88,6 +89,21 @@
       "compiledActSections": 26,
       "federalCourtRules": 73,
       "sitemapURLs": 103
+    },
+    {
+      "base": "https://nanalab.kr/world-law-us-03/source-releases/us-title19-pl119-154-20261215/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-03/source-releases/us-title19-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title19-pl119-154-20261215/index.html",
+        "en": "source-releases/us-title19-pl119-154-20261215/en/index.html",
+        "zh": "source-releases/us-title19-pl119-154-20261215/zh/index.html",
+        "es": "source-releases/us-title19-pl119-154-20261215/es/index.html"
+      },
+      "sourceSnapshots": 873,
+      "codeSectionSnapshots": 873,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "sitemapURLs": 877
     }
   ],
   "textOnly": true,
@@ -103,6 +119,7 @@
   "sourceFamilies": [
     "OLRC-USLM-nonpositive-law-code-sections",
     "OLRC-USLM-positive-law-code-sections",
-    "OLRC-USLM-compiled-Act-and-federal-court-rule-text"
+    "OLRC-USLM-compiled-Act-and-federal-court-rule-text",
+    "OLRC-USLM-nonpositive-law-code-sections"
   ]
 }

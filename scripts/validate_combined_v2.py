@@ -57,6 +57,7 @@ for d in docs:
  assert d['canonicalUrl']==BASE+d['localPath'] and d['documentLanguage']=='en' and d['machineTranslation'] is False and not re.search(r'<(?:table|img|svg|math)(?:\s|>)',body,re.I)
  q=HTML();q.feed(html);visible=''.join(q.text);assert d['sourceCredit'] in visible and d['versionLabel'] in visible and all(str(c['heading'] or c['sourceIdentifier']) in visible for c in d['sourceContext']);chars+=d['retainedStatutoryBodyNonWhitespaceCharacters']
  if title==17:
+  assert 'href="'+BASE+REL+'license/">Source and reuse</a>' in html and ('href="'+BASE+'license/">Source and reuse</a>') not in html
   assert d['sourceIdentifier']=='/us/usc/t17/s'+d['sectionNumber'] and re.fullmatch(r'us-usc-t17-s(?:[0-9]+|104A|106A|121A)-pl119-154-d362dc005efb',d['id']) and d['sourceSnapshotIdentityKey']==d['sourceIdentifier']+'|'+d['sourceSectionXMLSha256']
   assert d['sourceSha256']=='d362dc005efb2d32b861988a090c81520e5be7e5f7fe11f916315673fd58514d' and d['archiveSha256']=='b64c034a022977769338a2c3d6a16150b0b7a6e225ccd507b3a054c69df5f177' and d['sourceXMLCreatedMetadata']=='2026-03-26T12:25:48'
   assert d['sourceData']=='https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc17@119-154.zip' and d['sourcePage']=='https://uscode.house.gov/us/usc/119-154/t17/s'+d['sectionNumber']+'/'
